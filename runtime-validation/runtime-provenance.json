@@ -1,0 +1,20 @@
+{
+  "mame_sha256": "a1aa7912168c9d1b05e611906bc21b8b9be3935822aead36d12a1da363150b7d",
+  "warning": "Diagnostic BIOS adapter: old fixed font retained; missing SM1 uses cartridge decrypted M1 prefix. Not a clean MAME BIOS set. No score/program ROM patched. Validate game program separately.",
+  "sp-s2.sp1": {
+    "crc32": "9036d879",
+    "sha256": "ae1c5cc9a0acdead8a3d5a16ee84f575582f2209677464b05a2b8b0451f658a1"
+  },
+  "sfix.sfix": {
+    "crc32": "354029fc",
+    "sha256": "a2747cc4a637b7c2814730364016661e3f029a3c1de174b0919fe0324c8da943"
+  },
+  "000-lo.lo": {
+    "crc32": "5a86cff2",
+    "sha256": "2a76f023dc578804c6bcd58ed514ffc04fcb433b3bd75d4452575ffda57a0707"
+  },
+  "sm1.sm1": {
+    "crc32": "4fad2ff2",
+    "sha256": "03a61c8e1be6017279a6fee4a71910a12a7cdba536d83aa38b6be710e7364d9a"
+  }
+}

@@ -1,0 +1,7 @@
+Character 0x16 dispatch: ['0x22e34', '0x22e72', '0x22e76']
+Character branch flag 0 => 30 points once; second preparation grants zero
+Character branch flag 1 => 40 points once; second preparation grants zero
+Collision 0x0 dispatch 0 0x1c2ec
+Collision 0xa dispatch 3 0x1c488
+Collision 0xb dispatch 4 0x1c4fc
+PASS: isolated ROM subroutines only; no full-game move-name or guard verification

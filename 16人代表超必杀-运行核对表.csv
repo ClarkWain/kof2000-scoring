@@ -1,0 +1,17 @@
+﻿人物,招式,普通基础分增量,MAX基础分增量,普通非零加分帧数,MAX非零加分帧数,本次普通最大HIT计数,本次MAX最大HIT计数,条件,普通证据,MAX证据
+K′,连锁驱动,25,30,2,2,14,26,眼镜及乱舞均命中,runtime-validation/results/k_dash_chain_normal/k_dash_chain_normal.csv,runtime-validation/results/extended_k_dash_chain_max/extended_k_dash_chain_max.csv
+红丸,雷光拳,25,30,1,1,5,9,本次近距离命中,runtime-validation/results/benimaru_raikou_normal/benimaru_raikou_normal.csv,runtime-validation/results/extended_benimaru_raikou_max/extended_benimaru_raikou_max.csv
+罗伯特,龙虎乱舞,25,30,1,1,15,27,完整乱舞,runtime-validation/results/robert_ranbu_normal/robert_ranbu_normal.csv,runtime-validation/results/extended_robert_ranbu_max/extended_robert_ranbu_max.csv
+坂崎琢磨,龙虎乱舞,25,30,1,1,10,14,完整乱舞,runtime-validation/results/takuma_ranbu_normal/takuma_ranbu_normal.csv,runtime-validation/results/extended_takuma_ranbu_max/extended_takuma_ranbu_max.csv
+克拉克,终结阿根廷攻击,30,40,1,2,0,1,等至摔投收尾结束,runtime-validation/results/clark_argentine_long_normal/clark_argentine_long_normal.csv,runtime-validation/results/clark_argentine_long_max/clark_argentine_long_max.csv
+King（琼）,幻象之舞,25,30,1,1,14,20,完整乱舞,runtime-validation/results/king_illusion_normal/king_illusion_normal.csv,runtime-validation/results/extended_king_illusion_max/extended_king_illusion_max.csv
+玛丽,动感闪光,25,30,2,2,1,1,更正输入后的完整流程,runtime-validation/results/mary_dynamite_corrected_normal/mary_dynamite_corrected_normal.csv,runtime-validation/results/mary_dynamite_corrected_max/mary_dynamite_corrected_max.csv
+陈国汉,铁球大压杀,25,30,1,1,1,1,MAX仅观测30；不宣称两段60可达,runtime-validation/results/chang_press_normal/chang_press_normal.csv,runtime-validation/results/extended_chang_press_max/extended_chang_press_max.csv
+蔡宝健,凤凰脚,25,30,1,1,14,28,完整乱舞,runtime-validation/results/choi_phoenix_normal/choi_phoenix_normal.csv,runtime-validation/results/extended_choi_phoenix_max/extended_choi_phoenix_max.csv
+全勋,凤凰裂爪脚,26,31,6,9,12,15,多个独立攻击对象有效入账,runtime-validation/results/jhun_phoenix_normal/jhun_phoenix_normal.csv,runtime-validation/results/extended_jhun_phoenix_max/extended_jhun_phoenix_max.csv
+草薙京,大蛇薙,25,10,1,1,1,3,MAX此处是释放火焰命中；贴身蓄力另观测30,runtime-validation/results/kyo_orochinagi_normal/kyo_orochinagi_normal.csv,runtime-validation/results/extended_kyo_orochinagi_max/extended_kyo_orochinagi_max.csv
+八神,八稚女,25,30,1,1,8,8,完整乱舞,runtime-validation/results/iori_yaotome_normal/iori_yaotome_normal.csv,runtime-validation/results/extended_iori_yaotome_max/extended_iori_yaotome_max.csv
+瓦妮莎,猛击拳击手／冠军拳击手,25,30,1,1,13,12,普通名猛击；MAX名冠军；非另一超杀疯狂拳击手,runtime-validation/results/vanessa_puncher_normal/vanessa_puncher_normal.csv,runtime-validation/results/extended_vanessa_puncher_max/extended_vanessa_puncher_max.csv
+麟,乱舞·毒蛾,25,30,1,1,13,23,完整乱舞,runtime-validation/results/lin_ranbu_normal/lin_ranbu_normal.csv,runtime-validation/results/extended_lin_ranbu_max/extended_lin_ranbu_max.csv
+塞斯,胴取七闷杀,0,0,0,0,1,1,对手攻击成功触发；造成伤害；0不是未触发样本,runtime-validation/results/seth_seven_counter_normal_85/seth_seven_counter_normal_85.csv,runtime-validation/results/seth_seven_counter_max_85/seth_seven_counter_max_85.csv
+库拉,钻石冰刃,8,30,1,3,1,3,独立冰刃对象均有效入账,runtime-validation/results/kula_edge_normal/kula_edge_normal.csv,runtime-validation/results/extended_kula_edge_max/extended_kula_edge_max.csv

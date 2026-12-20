@@ -1,0 +1,2591 @@
+[
+  {
+    "case": "seth_seven_counter_normal_85",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 1,
+    "hp2_final": 57,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "seth_seven_counter_normal_85",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true,
+      "p2inputs": [
+        [
+          85,
+          8,
+          64
+        ]
+      ]
+    }
+  },
+  {
+    "case": "seth_seven_counter_normal_105",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "hp1_final": 93,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "seth_seven_counter_normal_105",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true,
+      "p2inputs": [
+        [
+          105,
+          8,
+          64
+        ]
+      ]
+    }
+  },
+  {
+    "case": "seth_seven_counter_max_85",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 1,
+    "hp2_final": 40,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "seth_seven_counter_max_85",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true,
+      "p2inputs": [
+        [
+          85,
+          8,
+          64
+        ]
+      ]
+    }
+  },
+  {
+    "case": "seth_seven_counter_max_105",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "hp1_final": 93,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "seth_seven_counter_max_105",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true,
+      "p2inputs": [
+        [
+          105,
+          8,
+          64
+        ]
+      ]
+    }
+  },
+  {
+    "case": "clark_max_commit_trace",
+    "character": 14,
+    "score_increment": 40,
+    "max_hit_bcd": 1,
+    "hp2_final": 48,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "365",
+        "score_bcd": "20",
+        "hit_bcd": "1",
+        "hp2": "3E"
+      },
+      {
+        "frame": "463",
+        "score_bcd": "40",
+        "hit_bcd": "1",
+        "hp2": "30"
+      }
+    ],
+    "config": {
+      "name": "clark_max_commit_trace",
+      "state": "char_0e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 374,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_heat_far_normal100",
+    "character": 0,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 74,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "100",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "hp2": "4A"
+      }
+    ],
+    "config": {
+      "name": "k_dash_heat_far_normal100",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 450,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_heat_far_max100",
+    "character": 0,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 74,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "100",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "hp2": "4A"
+      }
+    ],
+    "config": {
+      "name": "k_dash_heat_far_max100",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 450,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_heat_far_normal160",
+    "character": 0,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 74,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "100",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "hp2": "4A"
+      }
+    ],
+    "config": {
+      "name": "k_dash_heat_far_normal160",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 510,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_heat_far_max160",
+    "character": 0,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 74,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "100",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "hp2": "4A"
+      }
+    ],
+    "config": {
+      "name": "k_dash_heat_far_max160",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 510,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "iori_aoi_three_16",
+    "character": 30,
+    "score_increment": 8,
+    "max_hit_bcd": 1,
+    "hp2_final": 96,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "51",
+        "score_bcd": "4",
+        "hit_bcd": "1",
+        "hp2": "63"
+      },
+      {
+        "frame": "116",
+        "score_bcd": "8",
+        "hit_bcd": "1",
+        "hp2": "60"
+      }
+    ],
+    "config": {
+      "name": "iori_aoi_three_16",
+      "state": "char_1e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          6,
+          20
+        ],
+        [
+          65,
+          4,
+          2
+        ],
+        [
+          69,
+          4,
+          6
+        ],
+        [
+          73,
+          6,
+          20
+        ],
+        [
+          95,
+          4,
+          2
+        ],
+        [
+          99,
+          4,
+          6
+        ],
+        [
+          103,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_crow_follow_16",
+    "character": 0,
+    "score_increment": 6,
+    "max_hit_bcd": 2,
+    "hp2_final": 91,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "47",
+        "score_bcd": "6",
+        "hit_bcd": "1",
+        "hp2": "5E"
+      }
+    ],
+    "config": {
+      "name": "k_dash_crow_follow_16",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          2
+        ],
+        [
+          38,
+          6,
+          26
+        ],
+        [
+          70,
+          8,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "iori_aoi_three_64",
+    "character": 30,
+    "score_increment": 10,
+    "max_hit_bcd": 2,
+    "hp2_final": 84,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "54",
+        "score_bcd": "4",
+        "hit_bcd": "1",
+        "hp2": "62"
+      },
+      {
+        "frame": "89",
+        "score_bcd": "7",
+        "hit_bcd": "1",
+        "hp2": "5D"
+      },
+      {
+        "frame": "125",
+        "score_bcd": "10",
+        "hit_bcd": "2",
+        "hp2": "54"
+      }
+    ],
+    "config": {
+      "name": "iori_aoi_three_64",
+      "state": "char_1e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          6,
+          68
+        ],
+        [
+          65,
+          4,
+          2
+        ],
+        [
+          69,
+          4,
+          6
+        ],
+        [
+          73,
+          6,
+          68
+        ],
+        [
+          95,
+          4,
+          2
+        ],
+        [
+          99,
+          4,
+          6
+        ],
+        [
+          103,
+          6,
+          68
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_crow_follow_64",
+    "character": 0,
+    "score_increment": 5,
+    "max_hit_bcd": 3,
+    "hp2_final": 89,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "51",
+        "score_bcd": "5",
+        "hit_bcd": "1",
+        "hp2": "5D"
+      }
+    ],
+    "config": {
+      "name": "k_dash_crow_follow_64",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          2
+        ],
+        [
+          38,
+          6,
+          74
+        ],
+        [
+          70,
+          8,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "iori_projectile_guard",
+    "character": 30,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 101,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "14CD8",
+    "changes": [],
+    "config": {
+      "name": "iori_projectile_guard",
+      "state": "char_1e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 430,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true,
+      "p2mask": 8
+    }
+  },
+  {
+    "case": "iori_yaotome_guard",
+    "character": 30,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "14CD8",
+    "changes": [],
+    "config": {
+      "name": "iori_yaotome_guard",
+      "state": "char_1e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true,
+      "p2mask": 8
+    }
+  },
+  {
+    "case": "iori_projectile_whiff",
+    "character": 30,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "iori_projectile_whiff",
+      "state": "char_1e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 430,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true,
+      "p2inputs": [
+        [
+          35,
+          5,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "case": "normal_stand_16",
+    "character": 0,
+    "score_increment": 1,
+    "max_hit_bcd": 1,
+    "hp2_final": 98,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "40",
+        "score_bcd": "1",
+        "hit_bcd": "1",
+        "hp2": "62"
+      }
+    ],
+    "config": {
+      "name": "normal_stand_16",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          6,
+          16
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_crouch_16",
+    "character": 0,
+    "score_increment": 1,
+    "max_hit_bcd": 1,
+    "hp2_final": 98,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "40",
+        "score_bcd": "1",
+        "hit_bcd": "1",
+        "hp2": "62"
+      }
+    ],
+    "config": {
+      "name": "normal_crouch_16",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          20,
+          40,
+          2
+        ],
+        [
+          30,
+          6,
+          16
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_jump_16",
+    "character": 0,
+    "score_increment": 2,
+    "max_hit_bcd": 1,
+    "hp2_final": 97,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "50",
+        "score_bcd": "2",
+        "hit_bcd": "1",
+        "hp2": "61"
+      }
+    ],
+    "config": {
+      "name": "normal_jump_16",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 410,
+      "inputs": [
+        [
+          20,
+          5,
+          9
+        ],
+        [
+          38,
+          6,
+          16
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_stand_32",
+    "character": 0,
+    "score_increment": 1,
+    "max_hit_bcd": 1,
+    "hp2_final": 98,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "41",
+        "score_bcd": "1",
+        "hit_bcd": "1",
+        "hp2": "62"
+      }
+    ],
+    "config": {
+      "name": "normal_stand_32",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          6,
+          32
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_crouch_32",
+    "character": 0,
+    "score_increment": 1,
+    "max_hit_bcd": 1,
+    "hp2_final": 99,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "41",
+        "score_bcd": "1",
+        "hit_bcd": "1",
+        "hp2": "63"
+      }
+    ],
+    "config": {
+      "name": "normal_crouch_32",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          20,
+          40,
+          2
+        ],
+        [
+          30,
+          6,
+          32
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_jump_32",
+    "character": 0,
+    "score_increment": 2,
+    "max_hit_bcd": 1,
+    "hp2_final": 96,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "50",
+        "score_bcd": "2",
+        "hit_bcd": "1",
+        "hp2": "60"
+      }
+    ],
+    "config": {
+      "name": "normal_jump_32",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 410,
+      "inputs": [
+        [
+          20,
+          5,
+          9
+        ],
+        [
+          38,
+          6,
+          32
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_stand_64",
+    "character": 0,
+    "score_increment": 6,
+    "max_hit_bcd": 2,
+    "hp2_final": 92,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "42",
+        "score_bcd": "3",
+        "hit_bcd": "1",
+        "hp2": "5F"
+      },
+      {
+        "frame": "56",
+        "score_bcd": "6",
+        "hit_bcd": "2",
+        "hp2": "5C"
+      }
+    ],
+    "config": {
+      "name": "normal_stand_64",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          6,
+          64
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_crouch_64",
+    "character": 0,
+    "score_increment": 3,
+    "max_hit_bcd": 1,
+    "hp2_final": 91,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "42",
+        "score_bcd": "3",
+        "hit_bcd": "1",
+        "hp2": "5B"
+      }
+    ],
+    "config": {
+      "name": "normal_crouch_64",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          20,
+          40,
+          2
+        ],
+        [
+          30,
+          6,
+          64
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_jump_64",
+    "character": 0,
+    "score_increment": 4,
+    "max_hit_bcd": 1,
+    "hp2_final": 93,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "51",
+        "score_bcd": "4",
+        "hit_bcd": "1",
+        "hp2": "5D"
+      }
+    ],
+    "config": {
+      "name": "normal_jump_64",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 410,
+      "inputs": [
+        [
+          20,
+          5,
+          9
+        ],
+        [
+          38,
+          6,
+          64
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_stand_128",
+    "character": 0,
+    "score_increment": 3,
+    "max_hit_bcd": 1,
+    "hp2_final": 92,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "44",
+        "score_bcd": "3",
+        "hit_bcd": "1",
+        "hp2": "5C"
+      }
+    ],
+    "config": {
+      "name": "normal_stand_128",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          6,
+          128
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_crouch_128",
+    "character": 0,
+    "score_increment": 3,
+    "max_hit_bcd": 1,
+    "hp2_final": 90,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "44",
+        "score_bcd": "3",
+        "hit_bcd": "1",
+        "hp2": "5A"
+      }
+    ],
+    "config": {
+      "name": "normal_crouch_128",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          20,
+          40,
+          2
+        ],
+        [
+          30,
+          6,
+          128
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "normal_jump_128",
+    "character": 0,
+    "score_increment": 4,
+    "max_hit_bcd": 1,
+    "hp2_final": 92,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "51",
+        "score_bcd": "4",
+        "hit_bcd": "1",
+        "hp2": "5C"
+      }
+    ],
+    "config": {
+      "name": "normal_jump_128",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 410,
+      "inputs": [
+        [
+          20,
+          5,
+          9
+        ],
+        [
+          38,
+          6,
+          128
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_0_64",
+    "character": 0,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 88,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "73",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "58"
+      }
+    ],
+    "config": {
+      "name": "throw_0_64",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_0_128",
+    "character": 0,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 88,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "66",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "58"
+      }
+    ],
+    "config": {
+      "name": "throw_0_128",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_2_64",
+    "character": 2,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 89,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "65",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "59"
+      }
+    ],
+    "config": {
+      "name": "throw_2_64",
+      "state": "char_02",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_2_128",
+    "character": 2,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "94",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_2_128",
+      "state": "char_02",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_9_64",
+    "character": 9,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "69",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_9_64",
+      "state": "char_09",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_9_128",
+    "character": 9,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 88,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "74",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "58"
+      }
+    ],
+    "config": {
+      "name": "throw_9_128",
+      "state": "char_09",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_11_64",
+    "character": 11,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 85,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "127",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "55"
+      }
+    ],
+    "config": {
+      "name": "throw_11_64",
+      "state": "char_0b",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_11_128",
+    "character": 11,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "88",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_11_128",
+      "state": "char_0b",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_14_64",
+    "character": 14,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "127",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_14_64",
+      "state": "char_0e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_14_128",
+    "character": 14,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "110",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_14_128",
+      "state": "char_0e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_20_64",
+    "character": 20,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "93",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_20_64",
+      "state": "char_14",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_20_128",
+    "character": 20,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "67",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_20_128",
+      "state": "char_14",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_21_64",
+    "character": 21,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 85,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "112",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "55"
+      }
+    ],
+    "config": {
+      "name": "throw_21_64",
+      "state": "char_15",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_21_128",
+    "character": 21,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "66",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_21_128",
+      "state": "char_15",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_25_64",
+    "character": 25,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 84,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "100",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "54"
+      }
+    ],
+    "config": {
+      "name": "throw_25_64",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_25_128",
+    "character": 25,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 78,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "328",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "4E"
+      }
+    ],
+    "config": {
+      "name": "throw_25_128",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_26_64",
+    "character": 26,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "239",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_26_64",
+      "state": "char_1a",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_26_128",
+    "character": 26,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 88,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "107",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "58"
+      }
+    ],
+    "config": {
+      "name": "throw_26_128",
+      "state": "char_1a",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_27_64",
+    "character": 27,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "58",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_27_64",
+      "state": "char_1b",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_27_128",
+    "character": 27,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "83",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_27_128",
+      "state": "char_1b",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_28_64",
+    "character": 28,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "79",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_28_64",
+      "state": "char_1c",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_28_128",
+    "character": 28,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "110",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_28_128",
+      "state": "char_1c",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_30_64",
+    "character": 30,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "77",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_30_64",
+      "state": "char_1e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_30_128",
+    "character": 30,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "92",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_30_128",
+      "state": "char_1e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_31_64",
+    "character": 31,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 87,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "57",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "throw_31_64",
+      "state": "char_1f",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_31_128",
+    "character": 31,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 86,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "257",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "56"
+      }
+    ],
+    "config": {
+      "name": "throw_31_128",
+      "state": "char_1f",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_32_64",
+    "character": 32,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 89,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "106",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "59"
+      }
+    ],
+    "config": {
+      "name": "throw_32_64",
+      "state": "char_20",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_32_128",
+    "character": 32,
+    "score_increment": 20,
+    "max_hit_bcd": 0,
+    "hp2_final": 90,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "106",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "5A"
+      },
+      {
+        "frame": "112",
+        "score_bcd": "20",
+        "hit_bcd": "0",
+        "hp2": "5A"
+      }
+    ],
+    "config": {
+      "name": "throw_32_128",
+      "state": "char_20",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_33_64",
+    "character": 33,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 84,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "371",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "54"
+      }
+    ],
+    "config": {
+      "name": "throw_33_64",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_33_128",
+    "character": 33,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 88,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "67",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "58"
+      }
+    ],
+    "config": {
+      "name": "throw_33_128",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_34_64",
+    "character": 34,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 79,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "190",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "4F"
+      }
+    ],
+    "config": {
+      "name": "throw_34_64",
+      "state": "char_22",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          72
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "throw_34_128",
+    "character": 34,
+    "score_increment": 10,
+    "max_hit_bcd": 0,
+    "hp2_final": 84,
+    "hp1_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "81",
+        "score_bcd": "10",
+        "hit_bcd": "0",
+        "hp2": "54"
+      }
+    ],
+    "config": {
+      "name": "throw_34_128",
+      "state": "char_22",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          6,
+          136
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  }
+]

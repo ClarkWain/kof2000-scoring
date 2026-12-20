@@ -1,0 +1,2157 @@
+[
+  {
+    "case": "mary_dynamite_corrected_normal",
+    "character": 21,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 63,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "85",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "5D"
+      },
+      {
+        "frame": "315",
+        "score_bcd": "25",
+        "hit_bcd": "0",
+        "p1state": "6B21A",
+        "hp2": "3F"
+      }
+    ],
+    "config": {
+      "name": "mary_dynamite_corrected_normal",
+      "state": "char_15",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          40
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "mary_dynamite_corrected_max",
+    "character": 21,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 51,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "85",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "60"
+      },
+      {
+        "frame": "470",
+        "score_bcd": "30",
+        "hit_bcd": "0",
+        "p1state": "6B21A",
+        "hp2": "33"
+      }
+    ],
+    "config": {
+      "name": "mary_dynamite_corrected_max",
+      "state": "char_15",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          168
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "clark_argentine_long_normal",
+    "character": 14,
+    "score_increment": 30,
+    "max_hit_bcd": 0,
+    "hp2_final": 65,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "427",
+        "score_bcd": "30",
+        "hit_bcd": "0",
+        "p1state": "5B28A",
+        "hp2": "41"
+      }
+    ],
+    "config": {
+      "name": "clark_argentine_long_normal",
+      "state": "char_0e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 374,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "seth_seven_close_normal",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "seth_seven_close_normal",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "clark_argentine_long_max",
+    "character": 14,
+    "score_increment": 40,
+    "max_hit_bcd": 1,
+    "hp2_final": 48,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "365",
+        "score_bcd": "20",
+        "hit_bcd": "1",
+        "p1state": "5B33A",
+        "hp2": "3E"
+      },
+      {
+        "frame": "463",
+        "score_bcd": "40",
+        "hit_bcd": "1",
+        "p1state": "5B370",
+        "hp2": "30"
+      }
+    ],
+    "config": {
+      "name": "clark_argentine_long_max",
+      "state": "char_0e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 374,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "seth_seven_close_max",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "seth_seven_close_max",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "chang_press_max_gap0",
+    "character": 25,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 71,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "86",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "47"
+      }
+    ],
+    "config": {
+      "name": "chang_press_max_gap0",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "chang_press_max_gap20",
+    "character": 25,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 71,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "86",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "47"
+      }
+    ],
+    "config": {
+      "name": "chang_press_max_gap20",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 370,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "chang_press_max_gap70",
+    "character": 25,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 71,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "86",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "47"
+      }
+    ],
+    "config": {
+      "name": "chang_press_max_gap70",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 420,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "chang_press_max_gap110",
+    "character": 25,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 56,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "161",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "7235E",
+        "hp2": "38"
+      }
+    ],
+    "config": {
+      "name": "chang_press_max_gap110",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 460,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "kyo_max_hold_gap0",
+    "character": 28,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 91,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "89",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "5B"
+      }
+    ],
+    "config": {
+      "name": "kyo_max_hold_gap0",
+      "state": "char_1c",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          90,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "kyo_max_hold_gap20",
+    "character": 28,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 91,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "89",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "5B"
+      }
+    ],
+    "config": {
+      "name": "kyo_max_hold_gap20",
+      "state": "char_1c",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 370,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          90,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "kyo_max_hold_gap70",
+    "character": 28,
+    "score_increment": 10,
+    "max_hit_bcd": 3,
+    "hp2_final": 56,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "164",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "78CFC",
+        "hp2": "4A"
+      }
+    ],
+    "config": {
+      "name": "kyo_max_hold_gap70",
+      "state": "char_1c",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 420,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          90,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "kyo_max_hold_gap110",
+    "character": 28,
+    "score_increment": 10,
+    "max_hit_bcd": 3,
+    "hp2_final": 56,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "164",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "78CFC",
+        "hp2": "4A"
+      }
+    ],
+    "config": {
+      "name": "kyo_max_hold_gap110",
+      "state": "char_1c",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 460,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          90,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_heat_normal",
+    "character": 0,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "k_dash_heat_normal",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 410,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "k_dash_heat_max",
+    "character": 0,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [],
+    "config": {
+      "name": "k_dash_heat_max",
+      "state": "char_00",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 410,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "benimaru_phantom_normal",
+    "character": 2,
+    "score_increment": 8,
+    "max_hit_bcd": 1,
+    "hp2_final": 94,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "59",
+        "score_bcd": "8",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "5E"
+      }
+    ],
+    "config": {
+      "name": "benimaru_phantom_normal",
+      "state": "char_02",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 380,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          40
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "mary_rose_normal",
+    "character": 21,
+    "score_increment": 40,
+    "max_hit_bcd": 9,
+    "hp2_final": 69,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "98",
+        "score_bcd": "15",
+        "hit_bcd": "1",
+        "p1state": "6B89C",
+        "hp2": "66"
+      },
+      {
+        "frame": "120",
+        "score_bcd": "40",
+        "hit_bcd": "2",
+        "p1state": "1BFC0",
+        "hp2": "55"
+      }
+    ],
+    "config": {
+      "name": "mary_rose_normal",
+      "state": "char_15",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "mary_typhoon_normal",
+    "character": 21,
+    "score_increment": 30,
+    "max_hit_bcd": 0,
+    "hp2_final": 73,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "155",
+        "score_bcd": "30",
+        "hit_bcd": "0",
+        "p1state": "6AADE",
+        "hp2": "49"
+      }
+    ],
+    "config": {
+      "name": "mary_typhoon_normal",
+      "state": "char_15",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          36
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "chang_rampage_normal",
+    "character": 25,
+    "score_increment": 25,
+    "max_hit_bcd": 11,
+    "hp2_final": 60,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "105",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "71F18",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "chang_rampage_normal",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "chang_flight_normal",
+    "character": 25,
+    "score_increment": 25,
+    "max_hit_bcd": 6,
+    "hp2_final": 63,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "99",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "51"
+      }
+    ],
+    "config": {
+      "name": "chang_flight_normal",
+      "state": "char_19",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          40
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "seth_palm_normal",
+    "character": 33,
+    "score_increment": 25,
+    "max_hit_bcd": 6,
+    "hp2_final": 72,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "87",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "seth_palm_normal",
+      "state": "char_21",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "robert_haoh_normal",
+    "character": 9,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 78,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "102",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "4FE2C",
+        "hp2": "4E"
+      }
+    ],
+    "config": {
+      "name": "robert_haoh_normal",
+      "state": "char_09",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 420,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          4
+        ],
+        [
+          38,
+          4,
+          6
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "robert_dragon_normal",
+    "character": 9,
+    "score_increment": 25,
+    "max_hit_bcd": 6,
+    "hp2_final": 66,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "89",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "5A"
+      }
+    ],
+    "config": {
+      "name": "robert_dragon_normal",
+      "state": "char_09",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          40
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "takuma_haoh_normal",
+    "character": 11,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 77,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "97",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "54280",
+        "hp2": "4D"
+      }
+    ],
+    "config": {
+      "name": "takuma_haoh_normal",
+      "state": "char_0b",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 420,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          4
+        ],
+        [
+          38,
+          4,
+          6
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "takuma_kishin_normal",
+    "character": 11,
+    "score_increment": 30,
+    "max_hit_bcd": 3,
+    "hp2_final": 70,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "91",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "5B"
+      }
+    ],
+    "config": {
+      "name": "takuma_kishin_normal",
+      "state": "char_0b",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "king_flash_normal",
+    "character": 20,
+    "score_increment": 25,
+    "max_hit_bcd": 3,
+    "hp2_final": 65,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "91",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "5A"
+      },
+      {
+        "frame": "155",
+        "score_bcd": "25",
+        "hit_bcd": "2",
+        "p1state": "1BFC0",
+        "hp2": "4D"
+      }
+    ],
+    "config": {
+      "name": "king_flash_normal",
+      "state": "char_14",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          6
+        ],
+        [
+          50,
+          6,
+          36
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "choi_tornado_normal",
+    "character": 26,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 84,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "118",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "73F48",
+        "hp2": "54"
+      }
+    ],
+    "config": {
+      "name": "choi_tornado_normal",
+      "state": "char_1a",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "vanessa_crazy_normal",
+    "character": 31,
+    "score_increment": 25,
+    "max_hit_bcd": 4,
+    "hp2_final": 70,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "95",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "1C040",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "vanessa_crazy_normal",
+      "state": "char_1f",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 350,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "lin_shadow_normal",
+    "character": 32,
+    "score_increment": 25,
+    "max_hit_bcd": 0,
+    "hp2_final": 75,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "233",
+        "score_bcd": "25",
+        "hit_bcd": "0",
+        "p1state": "7FEA2",
+        "hp2": "4B"
+      }
+    ],
+    "config": {
+      "name": "lin_shadow_normal",
+      "state": "char_20",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          4
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          8
+        ],
+        [
+          50,
+          4,
+          4
+        ],
+        [
+          54,
+          4,
+          6
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          10
+        ],
+        [
+          66,
+          6,
+          40
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "lin_poison_normal",
+    "character": 32,
+    "score_increment": 1,
+    "max_hit_bcd": 1,
+    "hp2_final": 99,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "46",
+        "score_bcd": "1",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "63"
+      }
+    ],
+    "config": {
+      "name": "lin_poison_normal",
+      "state": "char_20",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          2
+        ],
+        [
+          38,
+          6,
+          82
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "clark_running_normal",
+    "character": 14,
+    "score_increment": 30,
+    "max_hit_bcd": 0,
+    "hp2_final": 64,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "565",
+        "score_bcd": "30",
+        "hit_bcd": "0",
+        "p1state": "5BA78",
+        "hp2": "40"
+      }
+    ],
+    "config": {
+      "name": "clark_running_normal",
+      "state": "char_0e",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          4
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          8
+        ],
+        [
+          50,
+          4,
+          4
+        ],
+        [
+          54,
+          4,
+          6
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          10
+        ],
+        [
+          66,
+          6,
+          40
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  },
+  {
+    "case": "kula_freeze_normal",
+    "character": 34,
+    "score_increment": 20,
+    "max_hit_bcd": 2,
+    "hp2_final": 51,
+    "p1_final_state": "145B4",
+    "p2_final_state": "145B4",
+    "changes": [
+      {
+        "frame": "102",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "832E0",
+        "hp2": "5E"
+      },
+      {
+        "frame": "157",
+        "score_bcd": "20",
+        "hit_bcd": "2",
+        "p1state": "833CA",
+        "hp2": "33"
+      }
+    ],
+    "config": {
+      "name": "kula_freeze_normal",
+      "state": "char_22",
+      "frames": 900,
+      "energy": true,
+      "x1": 350,
+      "x2": 410,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "freeze_timer": true
+    }
+  }
+]

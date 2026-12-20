@@ -1,0 +1,2161 @@
+[
+  {
+    "case": "kula_edge_normal",
+    "character": 34,
+    "score_increment": 8,
+    "max_hit_bcd": 1,
+    "hp2_final": 70,
+    "changes": [
+      {
+        "frame": "99",
+        "score_bcd": "8",
+        "hit_bcd": "1",
+        "p1state": "82E70",
+        "hp2": "46"
+      }
+    ],
+    "config": {
+      "name": "kula_edge_normal",
+      "state": "char_22",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 430,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": true
+    },
+    "fixed_program_exact_match": true,
+    "fixed_program_sha256": "adc95265d58bea12724f4f5eb9ebfe1504cf98d21aae85965c737eaadc9ca78f"
+  },
+  {
+    "case": "kula_edge_max",
+    "character": 34,
+    "score_increment": 30,
+    "max_hit_bcd": 3,
+    "hp2_final": 47,
+    "changes": [
+      {
+        "frame": "98",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "82E70",
+        "hp2": "54"
+      },
+      {
+        "frame": "125",
+        "score_bcd": "20",
+        "hit_bcd": "2",
+        "p1state": "82E70",
+        "hp2": "42"
+      },
+      {
+        "frame": "169",
+        "score_bcd": "30",
+        "hit_bcd": "3",
+        "p1state": "82E70",
+        "hp2": "2F"
+      }
+    ],
+    "config": {
+      "name": "kula_edge_max",
+      "state": "char_22",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 430,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "jhun_phoenix_normal",
+    "character": 27,
+    "score_increment": 26,
+    "max_hit_bcd": 12,
+    "hp2_final": 73,
+    "changes": [
+      {
+        "frame": "95",
+        "score_bcd": "4",
+        "hit_bcd": "1",
+        "p1state": "76870",
+        "hp2": "5E"
+      },
+      {
+        "frame": "114",
+        "score_bcd": "8",
+        "hit_bcd": "3",
+        "p1state": "76870",
+        "hp2": "5A"
+      },
+      {
+        "frame": "128",
+        "score_bcd": "12",
+        "hit_bcd": "5",
+        "p1state": "76870",
+        "hp2": "58"
+      },
+      {
+        "frame": "142",
+        "score_bcd": "16",
+        "hit_bcd": "7",
+        "p1state": "76870",
+        "hp2": "56"
+      },
+      {
+        "frame": "160",
+        "score_bcd": "21",
+        "hit_bcd": "9",
+        "p1state": "76918",
+        "hp2": "4E"
+      },
+      {
+        "frame": "179",
+        "score_bcd": "26",
+        "hit_bcd": "10",
+        "p1state": "76918",
+        "hp2": "4B"
+      }
+    ],
+    "config": {
+      "name": "jhun_phoenix_normal",
+      "state": "char_1b",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          40
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "jhun_phoenix_max",
+    "character": 27,
+    "score_increment": 31,
+    "max_hit_bcd": 15,
+    "hp2_final": 56,
+    "changes": [
+      {
+        "frame": "96",
+        "score_bcd": "3",
+        "hit_bcd": "1",
+        "p1state": "769BC",
+        "hp2": "5D"
+      },
+      {
+        "frame": "114",
+        "score_bcd": "6",
+        "hit_bcd": "3",
+        "p1state": "769BC",
+        "hp2": "57"
+      },
+      {
+        "frame": "130",
+        "score_bcd": "9",
+        "hit_bcd": "5",
+        "p1state": "76A38",
+        "hp2": "55"
+      },
+      {
+        "frame": "166",
+        "score_bcd": "12",
+        "hit_bcd": "7",
+        "p1state": "76AB2",
+        "hp2": "53"
+      },
+      {
+        "frame": "190",
+        "score_bcd": "15",
+        "hit_bcd": "9",
+        "p1state": "76AB2",
+        "hp2": "51"
+      },
+      {
+        "frame": "219",
+        "score_bcd": "19",
+        "hit_bcd": "11",
+        "p1state": "76B4C",
+        "hp2": "43"
+      },
+      {
+        "frame": "250",
+        "score_bcd": "23",
+        "hit_bcd": "12",
+        "p1state": "76B4C",
+        "hp2": "3D"
+      },
+      {
+        "frame": "266",
+        "score_bcd": "27",
+        "hit_bcd": "13",
+        "p1state": "76B4C",
+        "hp2": "3A"
+      },
+      {
+        "frame": "283",
+        "score_bcd": "31",
+        "hit_bcd": "14",
+        "p1state": "76B4C",
+        "hp2": "39"
+      }
+    ],
+    "config": {
+      "name": "jhun_phoenix_max",
+      "state": "char_1b",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          168
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "benimaru_raikou_normal",
+    "character": 2,
+    "score_increment": 25,
+    "max_hit_bcd": 5,
+    "hp2_final": 72,
+    "changes": [
+      {
+        "frame": "94",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "42B86",
+        "hp2": "60"
+      }
+    ],
+    "config": {
+      "name": "benimaru_raikou_normal",
+      "state": "char_02",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "benimaru_raikou_max",
+    "character": 2,
+    "score_increment": 30,
+    "max_hit_bcd": 9,
+    "hp2_final": 57,
+    "changes": [
+      {
+        "frame": "92",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "42B26",
+        "hp2": "61"
+      }
+    ],
+    "config": {
+      "name": "benimaru_raikou_max",
+      "state": "char_02",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "iori_yami_sogi_normal",
+    "character": 30,
+    "score_increment": 24,
+    "max_hit_bcd": 3,
+    "hp2_final": 69,
+    "changes": [
+      {
+        "frame": "100",
+        "score_bcd": "8",
+        "hit_bcd": "1",
+        "p1state": "7CEF4",
+        "hp2": "5B"
+      },
+      {
+        "frame": "128",
+        "score_bcd": "16",
+        "hit_bcd": "2",
+        "p1state": "7CFA2",
+        "hp2": "50"
+      },
+      {
+        "frame": "195",
+        "score_bcd": "24",
+        "hit_bcd": "3",
+        "p1state": "7CFBC",
+        "hp2": "45"
+      }
+    ],
+    "config": {
+      "name": "iori_yami_sogi_normal",
+      "state": "char_1e",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "iori_yaotome_normal",
+    "character": 30,
+    "score_increment": 25,
+    "max_hit_bcd": 8,
+    "hp2_final": 73,
+    "changes": [
+      {
+        "frame": "104",
+        "score_bcd": "25",
+        "hit_bcd": "2",
+        "p1state": "7C9C4",
+        "hp2": "63"
+      }
+    ],
+    "config": {
+      "name": "iori_yaotome_normal",
+      "state": "char_1e",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "iori_yaotome_max",
+    "character": 30,
+    "score_increment": 30,
+    "max_hit_bcd": 8,
+    "hp2_final": 52,
+    "changes": [
+      {
+        "frame": "104",
+        "score_bcd": "30",
+        "hit_bcd": "2",
+        "p1state": "7C9C4",
+        "hp2": "63"
+      }
+    ],
+    "config": {
+      "name": "iori_yaotome_max",
+      "state": "char_1e",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "k_dash_chain_normal",
+    "character": 0,
+    "score_increment": 25,
+    "max_hit_bcd": 14,
+    "hp2_final": 66,
+    "changes": [
+      {
+        "frame": "98",
+        "score_bcd": "5",
+        "hit_bcd": "1",
+        "p1state": "3E1C0",
+        "hp2": "60"
+      },
+      {
+        "frame": "132",
+        "score_bcd": "25",
+        "hit_bcd": "3",
+        "p1state": "1BFC0",
+        "hp2": "57"
+      }
+    ],
+    "config": {
+      "name": "k_dash_chain_normal",
+      "state": "char_00",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 420,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "k_dash_chain_max",
+    "character": 0,
+    "score_increment": 30,
+    "max_hit_bcd": 26,
+    "hp2_final": 41,
+    "changes": [
+      {
+        "frame": "99",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "3E1C0",
+        "hp2": "5D"
+      },
+      {
+        "frame": "137",
+        "score_bcd": "30",
+        "hit_bcd": "3",
+        "p1state": "1BFC0",
+        "hp2": "54"
+      }
+    ],
+    "config": {
+      "name": "k_dash_chain_max",
+      "state": "char_00",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 420,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "mary_dynamite_normal",
+    "character": 21,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "changes": [],
+    "config": {
+      "name": "mary_dynamite_normal",
+      "state": "char_15",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          36
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "mary_dynamite_max",
+    "character": 21,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "changes": [],
+    "config": {
+      "name": "mary_dynamite_max",
+      "state": "char_15",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 385,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          164
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "chang_press_normal",
+    "character": 25,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 71,
+    "changes": [
+      {
+        "frame": "86",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "47"
+      }
+    ],
+    "config": {
+      "name": "chang_press_normal",
+      "state": "char_19",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "chang_press_max",
+    "character": 25,
+    "score_increment": 30,
+    "max_hit_bcd": 1,
+    "hp2_final": 71,
+    "changes": [
+      {
+        "frame": "86",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1BFC0",
+        "hp2": "47"
+      }
+    ],
+    "config": {
+      "name": "chang_press_max",
+      "state": "char_19",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          2
+        ],
+        [
+          46,
+          4,
+          10
+        ],
+        [
+          50,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "kyo_orochinagi_normal",
+    "character": 28,
+    "score_increment": 25,
+    "max_hit_bcd": 1,
+    "hp2_final": 73,
+    "changes": [
+      {
+        "frame": "107",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "78CFC",
+        "hp2": "49"
+      }
+    ],
+    "config": {
+      "name": "kyo_orochinagi_normal",
+      "state": "char_1c",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "kyo_orochinagi_max",
+    "character": 28,
+    "score_increment": 10,
+    "max_hit_bcd": 3,
+    "hp2_final": 54,
+    "changes": [
+      {
+        "frame": "106",
+        "score_bcd": "10",
+        "hit_bcd": "1",
+        "p1state": "78CFC",
+        "hp2": "49"
+      }
+    ],
+    "config": {
+      "name": "kyo_orochinagi_max",
+      "state": "char_1c",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "seth_seven_normal",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "changes": [],
+    "config": {
+      "name": "seth_seven_normal",
+      "state": "char_21",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 380,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "seth_seven_max",
+    "character": 33,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 102,
+    "changes": [],
+    "config": {
+      "name": "seth_seven_max",
+      "state": "char_21",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 380,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "robert_ranbu_normal",
+    "character": 9,
+    "score_increment": 25,
+    "max_hit_bcd": 15,
+    "hp2_final": 68,
+    "changes": [
+      {
+        "frame": "109",
+        "score_bcd": "25",
+        "hit_bcd": "2",
+        "p1state": "4FA16",
+        "hp2": "64"
+      }
+    ],
+    "config": {
+      "name": "robert_ranbu_normal",
+      "state": "char_09",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "robert_ranbu_max",
+    "character": 9,
+    "score_increment": 30,
+    "max_hit_bcd": 27,
+    "hp2_final": 48,
+    "changes": [
+      {
+        "frame": "105",
+        "score_bcd": "30",
+        "hit_bcd": "2",
+        "p1state": "4FA16",
+        "hp2": "64"
+      }
+    ],
+    "config": {
+      "name": "robert_ranbu_max",
+      "state": "char_09",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "takuma_ranbu_normal",
+    "character": 11,
+    "score_increment": 25,
+    "max_hit_bcd": 10,
+    "hp2_final": 70,
+    "changes": [
+      {
+        "frame": "92",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "54EE0",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "takuma_ranbu_normal",
+      "state": "char_0b",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "takuma_ranbu_max",
+    "character": 11,
+    "score_increment": 30,
+    "max_hit_bcd": 14,
+    "hp2_final": 54,
+    "changes": [
+      {
+        "frame": "92",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "54EE0",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "takuma_ranbu_max",
+      "state": "char_0b",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "king_illusion_normal",
+    "character": 20,
+    "score_increment": 25,
+    "max_hit_bcd": 14,
+    "hp2_final": 64,
+    "changes": [
+      {
+        "frame": "111",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "68A2E",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "king_illusion_normal",
+      "state": "char_14",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          36
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "king_illusion_max",
+    "character": 20,
+    "score_increment": 30,
+    "max_hit_bcd": 20,
+    "hp2_final": 46,
+    "changes": [
+      {
+        "frame": "112",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "68A2E",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "king_illusion_max",
+      "state": "char_14",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          164
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "choi_phoenix_normal",
+    "character": 26,
+    "score_increment": 25,
+    "max_hit_bcd": 14,
+    "hp2_final": 70,
+    "changes": [
+      {
+        "frame": "93",
+        "score_bcd": "25",
+        "hit_bcd": "2",
+        "p1state": "743DE",
+        "hp2": "64"
+      }
+    ],
+    "config": {
+      "name": "choi_phoenix_normal",
+      "state": "char_1a",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          36
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "choi_phoenix_max",
+    "character": 26,
+    "score_increment": 30,
+    "max_hit_bcd": 28,
+    "hp2_final": 52,
+    "changes": [
+      {
+        "frame": "93",
+        "score_bcd": "30",
+        "hit_bcd": "2",
+        "p1state": "743DE",
+        "hp2": "65"
+      }
+    ],
+    "config": {
+      "name": "choi_phoenix_max",
+      "state": "char_1a",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          8
+        ],
+        [
+          42,
+          4,
+          10
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          6
+        ],
+        [
+          54,
+          6,
+          164
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "vanessa_puncher_normal",
+    "character": 31,
+    "score_increment": 25,
+    "max_hit_bcd": 13,
+    "hp2_final": 73,
+    "changes": [
+      {
+        "frame": "96",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "1C040",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "vanessa_puncher_normal",
+      "state": "char_1f",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "vanessa_puncher_max",
+    "character": 31,
+    "score_increment": 30,
+    "max_hit_bcd": 12,
+    "hp2_final": 49,
+    "changes": [
+      {
+        "frame": "96",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1C040",
+        "hp2": "60"
+      }
+    ],
+    "config": {
+      "name": "vanessa_puncher_max",
+      "state": "char_1f",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "lin_ranbu_normal",
+    "character": 32,
+    "score_increment": 25,
+    "max_hit_bcd": 13,
+    "hp2_final": 67,
+    "changes": [
+      {
+        "frame": "93",
+        "score_bcd": "25",
+        "hit_bcd": "1",
+        "p1state": "1C040",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "lin_ranbu_normal",
+      "state": "char_20",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          6,
+          24
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "lin_ranbu_max",
+    "character": 32,
+    "score_increment": 30,
+    "max_hit_bcd": 23,
+    "hp2_final": 45,
+    "changes": [
+      {
+        "frame": "93",
+        "score_bcd": "30",
+        "hit_bcd": "1",
+        "p1state": "1C040",
+        "hp2": "66"
+      }
+    ],
+    "config": {
+      "name": "lin_ranbu_max",
+      "state": "char_20",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 390,
+      "inputs": [
+        [
+          30,
+          4,
+          2
+        ],
+        [
+          34,
+          4,
+          6
+        ],
+        [
+          38,
+          4,
+          4
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          2
+        ],
+        [
+          50,
+          4,
+          10
+        ],
+        [
+          54,
+          6,
+          88
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "clark_argentine_normal",
+    "character": 14,
+    "score_increment": 0,
+    "max_hit_bcd": 0,
+    "hp2_final": 65,
+    "changes": [],
+    "config": {
+      "name": "clark_argentine_normal",
+      "state": "char_0e",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 374,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          20
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  },
+  {
+    "case": "clark_argentine_max",
+    "character": 14,
+    "score_increment": 20,
+    "max_hit_bcd": 1,
+    "hp2_final": 62,
+    "changes": [
+      {
+        "frame": "365",
+        "score_bcd": "20",
+        "hit_bcd": "1",
+        "p1state": "5B33A",
+        "hp2": "3E"
+      }
+    ],
+    "config": {
+      "name": "clark_argentine_max",
+      "state": "char_0e",
+      "frames": 420,
+      "energy": true,
+      "x1": 350,
+      "x2": 374,
+      "inputs": [
+        [
+          30,
+          4,
+          8
+        ],
+        [
+          34,
+          4,
+          10
+        ],
+        [
+          38,
+          4,
+          2
+        ],
+        [
+          42,
+          4,
+          6
+        ],
+        [
+          46,
+          4,
+          4
+        ],
+        [
+          50,
+          4,
+          8
+        ],
+        [
+          54,
+          4,
+          10
+        ],
+        [
+          58,
+          4,
+          2
+        ],
+        [
+          62,
+          4,
+          6
+        ],
+        [
+          66,
+          6,
+          84
+        ]
+      ],
+      "snapshots": true,
+      "verify_program": false
+    }
+  }
+]

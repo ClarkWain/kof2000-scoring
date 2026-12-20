@@ -1,0 +1,8 @@
+16 selector values and exhausted budgets: 32 checks passed
+budget=255: 255 grants of 40, then no grant; full counter= (10200, 0)
+old 9998 selector 2 => full 10000 low-four-digits 0
+old 9999 selector 15 => full 10039 low-four-digits 39
+old 9999980 selector 15 => full 9999990 low-four-digits 9990
+PASS: machine instructions executed, synthetic inputs only
+Actual transfer and restore: P=39 preserved, 2 checks passed
+Commit does not clear pending value: verified; NOT proof of a gameplay repeat exploit

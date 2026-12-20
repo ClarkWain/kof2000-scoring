@@ -1,0 +1,11 @@
+(0, 4, 0, 40, 24, 18, 5, 5) => 144
+(1, 4, 144, 40, 24, 18, 5, 5) => 196
+(2, 4, 196, 20, 8, 3, 0, 0) => 163
+(0, 8, 0, 40, 24, 18, 5, 5) => 508
+Formula matrix: 56 passed
+Round bonus (60, 102, True) => time,health,perfect [9, 10, 5]
+Round bonus (50, 80, False) => time,health,perfect [8, 8, 0]
+Round bonus (49, 59, False) => time,health,perfect [7, 5, 0]
+Round bonus (30, 9, False) => time,health,perfect [4, 0, 0]
+Round bonus (0, 1, False) => time,health,perfect [0, 0, 0]
+Round bonus: 5 passed
